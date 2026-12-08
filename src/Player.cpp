@@ -36,7 +36,7 @@ SendStatus Player::SendProcess(MessageArgs* args)
 	{
 	case PacketType::C_MOVE_START:
 	{
-		// µÓ∑œ
+		// Îì±Î°ù
 		if (!_gameStarted || !_ch->IsActive())
 			return SendStatus::Failure;
 
@@ -52,7 +52,7 @@ SendStatus Player::SendProcess(MessageArgs* args)
 	}
 	case PacketType::C_ROTATE_START:
 	{
-		// µÓ∑œ
+		// Îì±Î°ù
 		if (!_gameStarted || !_ch->IsActive())
 			return SendStatus::Failure;
 
@@ -68,7 +68,7 @@ SendStatus Player::SendProcess(MessageArgs* args)
 	}
 	case PacketType::C_PROJECTILE_SHOOT_START:
 	{
-		// µÓ∑œ
+		// Îì±Î°ù
 		if (!_gameStarted || !_ch->IsActive())
 			return SendStatus::Failure;
 
@@ -85,7 +85,7 @@ SendStatus Player::SendProcess(MessageArgs* args)
 	}
 	case PacketType::C_MATCH_START:
 	{
-		// µÓ∑œ
+		// Îì±Î°ù
 		if (_gameStarted)
 			return SendStatus::Ignore;
 
@@ -99,7 +99,7 @@ SendStatus Player::SendProcess(MessageArgs* args)
 	}
 	case PacketType::C_SCENE_READY:
 	{
-		// µÓ∑œ
+		// Îì±Î°ù
 		C_SceneReadyArgs* param = (C_SceneReadyArgs*)args;
 		break;
 	}
@@ -110,14 +110,14 @@ SendStatus Player::SendProcess(MessageArgs* args)
 	}
 	case PacketType::C_ACCOUNT_INFO_DEBUG:
 	{
-		// µÓ∑œ
+		// Îì±Î°ù
 		C_AccountInfoDebugArgs* param = (C_AccountInfoDebugArgs*)args;
 		param->accountId = _accountNo;
 		break;
 	}
 	case PacketType::C_RETURN_TO_LOBBY:
 	{
-		// µÓ∑œ
+		// Îì±Î°ù
 		C_ReturnToLobbyArgs* param = (C_ReturnToLobbyArgs*)args;
 		break;
 	}

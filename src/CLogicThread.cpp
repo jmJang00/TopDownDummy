@@ -97,7 +97,7 @@ void CLogicThread::EnqueueMessage(Message* msg)
 		else
 		{
 			_dummy->Disconnect(msg->sessionId);
-			SLOGA(L"DummyClient", L"# ¸Þ½ÃÁö Å¥ »çÀÌÁî ÃÊ°ú Disconnect", msg->sessionId.total);
+			SLOGA(L"DummyClient", L"# ë©”ì‹œì§€ í ì‚¬ì´ì¦ˆ ì´ˆê³¼ Disconnect", msg->sessionId.total);
 		}
 	}
 	else

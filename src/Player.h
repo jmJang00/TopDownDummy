@@ -344,7 +344,7 @@ public:
 	bool _malicious = false;
 	PlayerBT* _bt = nullptr;
 	FSessionId _sessionId = { 0 };
-    // µð½ºÄ¿³ØÆ® ½Ã°£ ºÐ¸®
+    // ë””ìŠ¤ì»¤ë„¥íŠ¸ ì‹œê°„ ë¶„ë¦¬
 	uint64_t _requestTime = 0;
 	uint64_t _responseTime = 0;
 	unsigned long long _accountNo = 0; 
