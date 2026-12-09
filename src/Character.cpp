@@ -284,7 +284,7 @@ void Character::Simulate(unsigned int dt)
 	}
 	else
 	{
-		// ¼­¹ö°¡ ÃæºÐÈ÷ µû¶ó¿Ô´Â°¡?
+		// ì„œë²„ê°€ ì¶©ë¶„ížˆ ë”°ë¼ì™”ëŠ”ê°€?
 		if (_serverTick >= _currentTick)
 		{
 			_waitingForServer = false;
@@ -294,7 +294,7 @@ void Character::Simulate(unsigned int dt)
 	int diff = _serverTick - _currentTick;
 
 	float scale = 1.0f;
-	// Æ½ Â÷ÀÌ°¡ ³Ê¹« ¸¹ÀÌ ³ª¸é °íÁ¤
+	// í‹± ì°¨ì´ê°€ ë„ˆë¬´ ë§Žì´ ë‚˜ë©´ ê³ ì •
 	if (diff > 10)
 	{
 		_accum = diff * DELTA_TIME;
